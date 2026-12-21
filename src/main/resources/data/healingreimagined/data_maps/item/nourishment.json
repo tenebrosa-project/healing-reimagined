@@ -1,0 +1,368 @@
+{
+  "values": {
+    "minecraft:apple": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 4,
+          "duration": 80
+        }
+      ]
+    },
+    "minecraft:baked_potato": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 5,
+          "duration": 100
+        }
+      ]
+    },
+    "minecraft:beef": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 3,
+          "duration": 60
+        }
+      ]
+    },
+    "minecraft:beetroot": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 1,
+          "duration": 20
+        }
+      ]
+    },
+    "minecraft:beetroot_soup": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:bread": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 5,
+          "duration": 100
+        }
+      ]
+    },
+    "minecraft:carrot": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 3,
+          "duration": 60
+        }
+      ]
+    },
+    "minecraft:chicken": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:chorus_fruit": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 4,
+          "duration": 80
+        }
+      ]
+    },
+    "minecraft:cod": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:cooked_beef": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 8,
+          "duration": 160
+        }
+      ]
+    },
+    "minecraft:cooked_chicken": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:cooked_cod": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 5,
+          "duration": 100
+        }
+      ]
+    },
+    "minecraft:cooked_mutton": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:cooked_porkchop": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 8,
+          "duration": 160
+        }
+      ]
+    },
+    "minecraft:cooked_rabbit": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 5,
+          "duration": 100
+        }
+      ]
+    },
+    "minecraft:cooked_salmon": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:cookie": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:dried_kelp": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 1,
+          "duration": 20
+        }
+      ]
+    },
+    "minecraft:enchanted_golden_apple": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 100,
+          "mode": "percent_max_health",
+          "duration": 200
+        }
+      ]
+    },
+    "minecraft:glow_berries": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:golden_apple": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 20,
+          "mode": "percent_max_health",
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:golden_carrot": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:honey_bottle": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:melon_slice": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:mushroom_stew": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:mutton": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:poisonous_potato": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": -2,
+          "duration": 40,
+          "color": "#AA00AA"
+        }
+      ]
+    },
+    "minecraft:porkchop": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 3,
+          "duration": 60
+        }
+      ]
+    },
+    "minecraft:potato": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 1,
+          "duration": 20
+        }
+      ]
+    },
+    "minecraft:pufferfish": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": -4,
+          "duration": 100,
+          "color": "#AA00AA"
+        }
+      ]
+    },
+    "minecraft:pumpkin_pie": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 8,
+          "duration": 160
+        }
+      ]
+    },
+    "minecraft:rabbit": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 3,
+          "duration": 60
+        }
+      ]
+    },
+    "minecraft:rabbit_stew": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 10,
+          "duration": 200
+        }
+      ]
+    },
+    "minecraft:rotten_flesh": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": -2,
+          "duration": 60
+        }
+      ]
+    },
+    "minecraft:salmon": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:spider_eye": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": -2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:suspicious_stew": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 6,
+          "duration": 120
+        }
+      ]
+    },
+    "minecraft:sweet_berries": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 2,
+          "duration": 40
+        }
+      ]
+    },
+    "minecraft:tropical_fish": {
+      "effects": [
+        {
+          "type": "healingreimagined:health",
+          "amount": 1,
+          "duration": 20
+        }
+      ]
+    }
+  }
+}

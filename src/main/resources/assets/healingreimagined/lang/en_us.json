@@ -1,0 +1,20 @@
+{
+  "nourishment.healingreimagined.health.gain": "+%s HP",
+  "nourishment.healingreimagined.health.loss": "-%s HP",
+  "nourishment.healingreimagined.health.gain_percent": "+%s%% max HP",
+  "nourishment.healingreimagined.health.loss_percent": "-%s%% max HP",
+  "tooltip.healingreimagined.duration": " over %ss",
+  "healingreimagined.configuration.title": "Healing Reimagined",
+  "healingreimagined.configuration.disableHunger": "Disable hunger",
+  "healingreimagined.configuration.convertFoodComponents": "Convert unmapped foods",
+  "healingreimagined.configuration.hpPerNutrition": "HP per nutrition point",
+  "healingreimagined.configuration.ticksPerNutrition": "Ticks per nutrition point",
+  "healingreimagined.configuration.hideHungerBar": "Hide food bar",
+  "healingreimagined.configuration.showPopups": "Show popups",
+  "healingreimagined.configuration.popupLifetimeTicks": "Popup lifetime (ticks)",
+  "healingreimagined.configuration.popupMaxLines": "Max popups at once",
+  "healingreimagined.configuration.popupYOffset": "Popup vertical offset",
+  "healingreimagined.configuration.showTooltips": "Show tooltip lines",
+  "command.healingreimagined.sethealth.success": "Set %s HP on %s",
+  "command.healingreimagined.sethealth.no_target": "Specify a player when running from the console"
+}

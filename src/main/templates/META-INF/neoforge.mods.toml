@@ -1,0 +1,36 @@
+# Healing Reimagined mod metadata.
+# Format: TOML v0.5.0 — https://github.com/toml-lang/toml
+
+modLoader="javafml" #mandatory
+loaderVersion="${loader_version_range}" #mandatory
+license="${mod_license}"
+
+[[mods]] #mandatory
+modId="${mod_id}" #mandatory
+version="${mod_version}" #mandatory
+displayName="${mod_name}" #mandatory
+authors="b4lmor"
+
+description='''
+Reimagines Minecraft's survival loop: hunger is disabled, and food and drinks restore (or drain)
+health over time instead of filling the hunger bar. Amounts are configured in flat HP or as a
+percentage of max health, per item via datapacks. Includes an API for other mods to create eatable
+and drinkable items with custom effects such as mana, plus coloured popups and tooltips.
+'''
+
+[[mixins]]
+config="${mod_id}.mixins.json"
+
+[[dependencies.${mod_id}]] #optional
+    modId="neoforge" #mandatory
+    type="required" #mandatory
+    versionRange="[${neo_version},)" #mandatory
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    type="required"
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"

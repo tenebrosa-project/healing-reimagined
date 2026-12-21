@@ -1,0 +1,20 @@
+{
+  "nourishment.healingreimagined.health.gain": "+%s ХП",
+  "nourishment.healingreimagined.health.loss": "-%s ХП",
+  "nourishment.healingreimagined.health.gain_percent": "+%s%% макс. ХП",
+  "nourishment.healingreimagined.health.loss_percent": "-%s%% макс. ХП",
+  "tooltip.healingreimagined.duration": " за %s с",
+  "healingreimagined.configuration.title": "Healing Reimagined",
+  "healingreimagined.configuration.disableHunger": "Отключить голод",
+  "healingreimagined.configuration.convertFoodComponents": "Конвертировать еду без настроек",
+  "healingreimagined.configuration.hpPerNutrition": "ХП за очко сытности",
+  "healingreimagined.configuration.ticksPerNutrition": "Тиков на очко сытности",
+  "healingreimagined.configuration.hideHungerBar": "Скрыть полоску еды",
+  "healingreimagined.configuration.showPopups": "Показывать всплывающий текст",
+  "healingreimagined.configuration.popupLifetimeTicks": "Время жизни текста (тики)",
+  "healingreimagined.configuration.popupMaxLines": "Макс. строк одновременно",
+  "healingreimagined.configuration.popupYOffset": "Смещение текста по вертикали",
+  "healingreimagined.configuration.showTooltips": "Строки в подсказках предметов",
+  "command.healingreimagined.sethealth.success": "Установлено %s ХП игроку %s",
+  "command.healingreimagined.sethealth.no_target": "Укажите игрока при выполнении из консоли"
+}
