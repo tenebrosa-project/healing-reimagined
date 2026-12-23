@@ -1,48 +1,50 @@
 # Healing Reimagined
 
-**NeoForge 1.21.1 · MIT License**
+[![Release](https://img.shields.io/github/v/release/tenebrosa-project/healing-reimagined?label=version)](https://github.com/tenebrosa-project/healing-reimagined/releases)
+[![Build](https://github.com/tenebrosa-project/healing-reimagined/actions/workflows/build.yml/badge.svg)](https://github.com/tenebrosa-project/healing-reimagined/actions/workflows/build.yml)
+[![License](https://img.shields.io/github/license/tenebrosa-project/healing-reimagined)](LICENSE)
+[![CurseForge](https://img.shields.io/badge/CurseForge-Download-orange?logo=curseforge)](https://www.curseforge.com/minecraft/mc-mods/healing-reimagined)
 
-Healing Reimagined reworks Minecraft's survival loop: the hunger system is disabled, and food and drinks
-restore (or drain) health **over time** instead of filling a hunger bar. Every value is configurable via
-server/client configs and datapacks, and other mods can define their own eatable/drinkable items and
-custom effects such as mana or stamina.
+Healing Reimagined reworks Minecraft's survival loop: the hunger system is disabled, and food and drinks restore (or drain) health **over time** instead of filling a hunger bar. Every value is configurable via server/client configs and datapacks, and other mods can define their own eatable/drinkable items and custom effects such as mana or stamina.
 
-## What the mod does
+[Changelog](CHANGELOG.md)
 
-- The food bar stays full, starvation and vanilla natural regeneration are removed, and any food can be
-  eaten at any time, even at full health (`disableHunger`, enabled by default; server config).
+## Overview
+
+### Features
+
+- The food bar stays full, starvation and vanilla natural regeneration are removed, and any food can be eaten at any time, even at full health (`disableHunger`, enabled by default; server config).
 - The hunger bar is hidden on the HUD (client config).
-- A consumed item applies a list of effects: flat HP, a percentage of max HP, or effects supplied by
-  other mods. Negative amounts deal damage. Effects are spread over a configurable number of ticks,
-  are saved with the entity, and keep running after a reload.
-- Coloured popups appear above the hotbar (`+5 HP` in green, `-2 HP` in red), and the same coloured
-  lines are added to item tooltips (`+8 HP over 8 s`). Colours and visibility are configurable.
-- All vanilla food and drink items are configured in
-  `data/healingreimagined/data_maps/item/nourishment.json`. By default they heal an amount equal to
-  their vanilla nutrition HP over `nutrition × 20` ticks; golden apples, rotten flesh, spider eyes,
-  poisonous potatoes, pufferfish and enchanted golden apples have special values.
-- Food from other mods with the vanilla `minecraft:food` component is converted automatically:
-  `nutrition × hpPerNutrition` HP over `nutrition × ticksPerNutrition` ticks (server config).
-- Vanilla item effects (golden apple regeneration, poisoning from rotten flesh, etc.) still work;
-  only the "nutrition" part is replaced.
+- A consumed item applies a list of effects: flat HP, a percentage of max HP, or effects supplied by other mods. Negative amounts deal damage. Effects are spread over a configurable number of ticks, are saved with the entity, and keep running after a reload.
+- Coloured popups appear above the hotbar (`+5 HP` in green, `-2 HP` in red), and the same coloured lines are added to item tooltips (`+8 HP over 8 s`). Colours and visibility are configurable.
+- All vanilla food and drink items have individual values in `data/healingreimagined/data_maps/item/nourishment.json`. HP and duration are independent: quick snacks heal fast, hearty meals heal slowly, and some items use a percentage of max HP (golden carrot `+50%`, golden apple `+66%`, enchanted golden apple `100%` over 2 s).
+- Food from other mods with the vanilla `minecraft:food` component is converted automatically: `nutrition × hpPerNutrition` HP over `nutrition × ticksPerNutrition` ticks (server config).
+- Vanilla item effects (golden apple regeneration, poisoning from rotten flesh, etc.) still work; only the "nutrition" part is replaced.
+- English and Russian localization.
 
-## Installation
+## Requirements
 
-Install [NeoForge 21.1.268 or newer for Minecraft 1.21.1](https://neoforged.net/), then put the mod
-jar into the `mods` folder. To build from source, run `./gradlew build` (Java 21) and use the jar from
-`build/libs/`.
+- Minecraft `1.21.1`
+- NeoForge `21.1.268+`
 
-## Testing command
+## Usage
 
-`/healingreimagined sethealth <hp> [target]` (short alias: `/sethp <hp> [target]`) sets a player's
-health directly, bypassing nourishment. `1 HP` is half a heart, values are clamped to the target's max
-health, and any running timed nourishment effects are cleared so the value stays put. Without
-`target` it affects the executing player; from the console a target is required. Permission level 2
-(op) is needed. Example: `/sethp 6` sets the player to 3 hearts.
+### Commands
+
+`/healingreimagined sethealth <hp> [target]` (short alias: `/sethp <hp> [target]`) sets a player's health directly, bypassing nourishment. Requires permission level 2 (op).
+
+- `1 HP` is half a heart; values are clamped to the target's max health.
+- Any running timed nourishment effects are cleared so the value stays put.
+- Without `target` it affects the executing player; from the console a target is required.
+- Example: `/sethp 6` sets the player to 3 hearts.
 
 ## Configuration
 
-### Server config (`config/healingreimagined-server.toml`)
+Existing config files are not overwritten with new defaults — delete the file or edit it manually after an update.
+
+### Server config
+
+`config/healingreimagined-server.toml`:
 
 | Option | Default | Meaning |
 | --- | --- | --- |
@@ -51,7 +53,9 @@ health, and any running timed nourishment effects are cleared so the value stays
 | `hpPerNutrition` | `1.0` | HP restored per vanilla nutrition point by automatic conversion. |
 | `ticksPerNutrition` | `20` | Ticks used to spread that healing (20 ticks = 1 second). |
 
-### Client config (`config/healingreimagined-client.toml`)
+### Client config
+
+`config/healingreimagined-client.toml`:
 
 | Option | Default | Meaning |
 | --- | --- | --- |
@@ -62,7 +66,9 @@ health, and any running timed nourishment effects are cleared so the value stays
 | `popupYOffset` | `0` | Vertical offset of popups in pixels (negative = higher). |
 | `showTooltips` | `true` | Add coloured nourishment lines to item tooltips. |
 
-## Datapacks
+## Data-driven customization
+
+### Data maps
 
 Add or override values in `data/<namespace>/data_maps/item/nourishment.json`:
 
@@ -76,12 +82,12 @@ Add or override values in `data/<namespace>/data_maps/item/nourishment.json`:
     },
     "minecraft:golden_apple": {
       "effects": [
-        { "type": "healingreimagined:health", "amount": 20, "mode": "percent_max_health", "duration": 120 }
+        { "type": "healingreimagined:health", "amount": 66, "mode": "percent_max_health", "duration": 60 }
       ]
     },
     "minecraft:enchanted_golden_apple": {
       "effects": [
-        { "type": "healingreimagined:health", "amount": 100, "mode": "percent_max_health", "duration": 200 }
+        { "type": "healingreimagined:health", "amount": 100, "mode": "percent_max_health", "duration": 40 }
       ]
     },
     "minecraft:pufferfish": {
@@ -105,12 +111,19 @@ Fields of `healingreimagined:health`:
 | `damage_type` | `minecraft:magic` | Damage type used for negative amounts. |
 | `color` | green / red | Override for the popup and tooltip colour, `"#RRGGBB"`. |
 
-The data map applies to items that can already be eaten or drunk. For your own items, use the API
-below or attach the `healingreimagined:nourishment` data component to a stack.
+The data map applies to items that can already be eaten or drunk. Lookup order for an item: `healingreimagined:nourishment` data component → `NourishmentProvider` → data map → automatic conversion of `minecraft:food`.
 
-## API for mod developers
+## API / For Mod Developers
 
-### Your own items
+### Public API
+
+- `Nourishment`, `NourishmentEffect`, `NourishmentEffectType<?>`, `NourishmentRegistries.EFFECT_TYPE_KEY`
+- `NourishmentProvider`, `NourishmentItem`, `NourishmentDrinkItem`
+- `NourishmentApi`, `NourishmentConsumeEvent`
+
+### Usage examples
+
+**Your own items:**
 
 ```java
 // Eatable item: 6 HP over 6 seconds + 10 mana over 6 seconds (ManaEffect is your own effect, see below)
@@ -122,11 +135,7 @@ ITEMS.register("health_tonic", () -> new NourishmentDrinkItem(new Item.Propertie
         Nourishment.of(HealthEffect.percent(30, 100)), 1.2F, Items.GLASS_BOTTLE));
 ```
 
-You can also implement `NourishmentProvider` on your own `Item` class, attach the
-`healingreimagined:nourishment` component to a stack, or define the item in a datapack. Lookup order:
-component → `NourishmentProvider` → data map → automatic conversion of `minecraft:food`.
-
-### Your own effects (mana, stamina, ...)
+**Your own effects (mana, stamina, ...):**
 
 ```java
 public record ManaEffect(float amount, int duration) implements NourishmentEffect {
@@ -155,21 +164,20 @@ Supplier<NourishmentEffectType<ManaEffect>> MANA =
         TYPES.register("mana", () -> new NourishmentEffectType<>(ManaEffect.CODEC));
 ```
 
-After registration the effect is available in JSON as
-`{ "type": "mymod:mana", "amount": 10, "duration": 120 }`. The engine handles spreading it over time,
-saving it with the entity, and showing the popup and tooltip, so an effect only applies its portion.
+After registration the effect is available in JSON as `{ "type": "mymod:mana", "amount": 10, "duration": 120 }`. The engine handles spreading it over time, saving it with the entity, and showing the popup and tooltip, so an effect only applies its portion.
 
-### Other entry points
+### Extension points
 
+- Implement `NourishmentProvider` on your `Item` class, attach the `healingreimagined:nourishment` component to a stack, or define the item in a datapack.
 - `NourishmentApi.apply(entity, nourishment)` — apply nourishment without an item (potions, blocks, commands).
 - `NourishmentApi.resolve(stack)` — inspect what an item does.
 - `NourishmentConsumeEvent` — cancel or modify effects before they are applied (server, `NeoForge.EVENT_BUS`).
 
-## Known limitations
+## Limitations & compatibility
 
 - Cake is a block and still uses the old food code, so eating it does not apply nourishment.
 - Natural regeneration is disabled together with hunger; heal with food, potions and similar effects.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). See [CHANGELOG.md](CHANGELOG.md) for release notes.
+MIT — see [LICENSE](LICENSE).
